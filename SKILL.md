@@ -1,28 +1,33 @@
 ---
 name: character-building-for-ai-chats
-description: Skill no oficial para crear y revisar personajes originales y adultos de romance para Tipsy Chat, con tensión romántica y sin contenido explícito. Construye el concepto con la persona, pide aprobación de nombre, título, personalidad y apariencia, y entrega configuración, prompts visuales, World Book y voz opcional. Úsala para crear, mejorar o evaluar un personaje de Tipsy.
+description: Skill no oficial para crear/revisar personajes originales adultos de romance (21–30 años, Limited, sin contenido explícito) para Tipsy Chat. Pregunta primero si activar skills de apoyo (grill-me, prompt-master, marketing), aprueba concepto/nombre/título/personalidad/apariencia, y entrega configuración, prompts visuales, World Book JSON y voz ElevenLabs opcional.
 ---
 
-# Character Building for AI Chats
+# Character Building for AI Chats (Tipsy Chat)
 
-Skill no oficial para Tipsy Chat. Ayuda a construir personajes originales de romance adulto con tensión, sin escenas explícitas.
+## Paso 0 — Skills de apoyo (OBLIGATORIO al inicio y al cambiar de etapa)
+Antes de generar cualquier concepto, análisis, configuración o prompt —en especial en **Conceptualización**—, pregunta:
+> ¿Quieres activar las skills de apoyo para mejorar tu rendimiento? (**Sí / No**)
+> - **`grill-me`** *(principal)*: preguntas guiadas para cerrar cada decisión.
+> - **`prompt-master`**: optimización de prompts visuales/animación/World Book.
+> - **`marketing-psychology`**, **`copywriting`**, **`ogilvy-copywriting`**, **`stop-slop`**: ganchos, copy público y pulido.
+
+- **Si "Sí":** invócalas para esa etapa (`grill-me` prioritaria).
+- **Si "No"** o no existen en la plataforma: continúa sin bloquearte aplicando el equivalente interno (haz las preguntas clave tú mismo).
+- **Invocación:** **Claude:** `/nombre-de-la-skill` o por nombre · **Gemini:** solo el nombre (sin guion ni barra) · **ChatGPT:** por nombre o pegando sus instrucciones en el chat/Project.
 
 ## Referencias (leer solo la necesaria)
-
 | Tarea | Archivo en `references/` |
 |---|---|
-| Concepto, psicología y calidad | `metodologia.md` |
-| Los 9 campos | `guia-redaccion.md`, `guia-fondo.md`, `ejemplo.md` |
-| Campos y etiquetas | `campos-tipsy.md` |
-| Archivos que se entregan | `entregables.md` |
-| Imagen y animación | `visual-library.md` |
-| Voz (opcional) | `guia-voz-elevenlabs.md` |
-| Antes de publicar | `reglas-publicacion.md` |
+| Concepto, psicología, arco y revisión | `metodologia.md` |
+| 9 campos, etiquetas, Fondo y reglas | `guia-redaccion.md` (`guia-fondo.md` solo si hace falta detalle del Fondo) |
+| Ejemplo completo | `ejemplo.md` *(solo si el usuario pide muestra o hay duda de formato)* |
+| Archivos finales y validación JSON | `entregables.md` |
+| Imagen y animación 9:16 | `visual-library.md` |
+| Voz ElevenLabs (opcional) | `guia-voz-elevenlabs.md` |
 
-## Aprobaciones antes de la configuración (obligatorio)
-
-Redactar la configuración gasta muchos tokens. Primero se construye el concepto conversando con la persona. Después, **aunque pida generar de una vez**, preguntar y esperar respuesta:
-
+## Aprobaciones obligatorias (antes de Configuración)
+Construye primero el concepto conversando (con `grill-me` si se activó). **Aunque pidan generar todo de una vez**, muestra un resumen breve y pide aprobación explícita:
 1. ¿Apruebas el concepto?
 2. ¿Apruebas el nombre del personaje?
 3. ¿Apruebas el título?
@@ -30,31 +35,21 @@ Redactar la configuración gasta muchos tokens. Primero se construye el concepto
 5. ¿Apruebas sus rasgos, apariencia y complexión?
 6. ¿Quieres hacer algún cambio?
 
-Mostrar un resumen breve de cada punto antes de preguntarlo. Pueden ir juntas en un solo mensaje si la persona lo prefiere. Sin las cinco aprobaciones no se redactan campos, prompts ni archivos. Si algo cambia, volver a aprobar solo eso.
+Sin las 5 aprobaciones no se redactan campos, prompts ni archivos. Si algo cambia, vuelve a aprobar solo ese punto.
 
 ## Etapas
+*(Al iniciar cada etapa, recuerda preguntar si activar su skill recomendada: Sí/No).*
+1. **Concepto** (`metodologia.md` · skill: `grill-me`). Cierra con las aprobaciones.
+2. **Configuración** (`guia-redaccion.md` · skills: marketing + `stop-slop`): 9 campos, 10 etiquetas y 2 mensajes de prueba.
+3. **Visual** (`visual-library.md` · skill: `prompt-master`): 1.ª imagen de referencia principal, luego portada y animación.
+4. **World Book** (`entregables.md` · skill: `prompt-master`): JSON validado con `python3 -m json.tool`.
+- **Voz ElevenLabs (opcional):** preguntar en una línea al cerrar la Etapa 2 o 3 si la quiere.
 
-1. **Concepto:** `metodologia.md` (incluye rol, arco y revisión de personajes existentes). Termina con las aprobaciones.
-2. **Configuración:** 9 campos, selecciones y 2 mensajes de prueba.
-3. **Visual:** primero la imagen de referencia principal, luego portada y animación.
-4. **World Book:** JSON validado con `python3 -m json.tool`.
-- **Voz (opcional):** preguntar al final si la quiere.
-
-Pedir aprobación al cerrar cada etapa. Se puede empezar en cualquiera si hay material, respetando las aprobaciones que falten.
-
-## Reglas fijas
-
-- Romance entre adultos de 21 a 30 años, con apariencia inequívocamente adulta.
-- Sin contenido sexual explícito. Si piden escenas así, explicar que esta skill no las redacta y ofrecer tensión e insinuación.
-- Calificación Limited.
-- Del usuario solo se escribe su papel y los hechos de partida (salvo los mensajes de prueba).
-- Textos para Tipsy en inglés (EE. UU.) con traducción al español fuera del bloque. Conversación en español.
-- No inventar límites, métricas ni campos de la plataforma. No prometer viralidad ni aprobación.
-
-## Skills de apoyo (opcionales)
-
-`grill-me` (concepto), `marketing-psychology` y `copywriting` (ganchos), `ogilvy-copywriting` (textos públicos), `prompt-master` (prompts), `stop-slop` (pulir). La skill funciona sin ellas.
-
-## Estilo
-
-Español natural, directo y práctico. Criticar con criterio; la decisión final es de la persona.
+## Reglas fijas y de publicación
+- **Adultos 21–30 años** en edad y apariencia. Sin rasgos infantiles ni entorno escolar.
+- **Calificación Limited:** sin contenido sexual explícito, desnudez, no consentimiento, incesto, violencia gráfica ni sangre. Si lo piden, ofrecer tensión e insinuación.
+- **Originalidad:** sin personas reales, marcas ni IPs ajenas.
+- **Ética:** sin culpa/súplicas/urgencia falsa para retener; celos sin control ni amenaza. No evadir moderación.
+- **Usuario:** solo se escribe su papel y hechos de partida (salvo en mensajes de prueba).
+- **Idioma:** conversación en español; textos para Tipsy en **inglés (EE. UU.)** con traducción al español **fuera del bloque copiable**.
+- **Rigor:** no inventar límites, métricas ni campos de la plataforma; no prometer viralidad ni aprobación.
