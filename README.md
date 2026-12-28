@@ -3,7 +3,7 @@
 An unofficial skill for creating adult romance characters for Tipsy Chat, with no explicit content. For adults. Not affiliated with Tipsy.
 
 ## Installation
-Download the ZIP and upload it as a skill in the Plugins section of Claude.
+Download the ZIP and upload it as a skill in the Plugins section of Claude, Gemini, ChatGPT or you favorite Ai
 
 ## What it does
 It builds the concept with you, asks you to approve it, and then delivers the character setup, visual prompts, a World Book and an optional voice.
