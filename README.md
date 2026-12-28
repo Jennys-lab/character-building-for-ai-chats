@@ -1,6 +1,6 @@
 # Character Building for AI Chats
 
-Skill no oficial para crear y revisar personajes originales de romance adulto (21–30 años, calificación **Limited**, sin contenido explícito) para **Tipsy Chat**.
+Skill no oficial para crear y revisar personajes originales de romance adulto (18–30 años, calificación **Limited**, sin contenido explícito) para **Tipsy Chat**.
 
 ---
 
