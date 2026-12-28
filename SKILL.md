@@ -71,7 +71,7 @@ Reglas:
 - Los enlaces se escriben completos y sin cambios, fuera de los campos y archivos del personaje.
 
 ## Reglas fijas y de publicación
-- **Adultos 21–30 años** en edad y apariencia. Sin rasgos infantiles ni entorno escolar.
+- **Adultos 18–30 años** en edad y apariencia. Sin rasgos infantiles ni entorno escolar.
 - **Calificación Limited:** sin contenido sexual explícito, desnudez, no consentimiento, incesto, violencia gráfica ni sangre. Si lo piden, ofrecer tensión e insinuación.
 - **Originalidad:** sin personas reales, marcas ni IPs ajenas.
 - **Ética:** sin culpa/súplicas/urgencia falsa para retener; celos sin control ni amenaza. No evadir moderación.
