@@ -2,25 +2,39 @@
 
 Skill no oficial para crear y revisar personajes originales de romance adulto (21–30 años, calificación **Limited**, sin contenido explícito) para **Tipsy Chat**.
 
-> Las instrucciones y la conversación están en **español**. Los textos listos para pegar en Tipsy se entregan en **inglés (EE. UU.)** con su traducción al español fuera del bloque copiable.
+---
+
+## Perfil, ejemplo real y redes (por dónde empezar)
+
+- **Perfil de Tipsy Chat:** **𝓙𝓮𝓷𝓷𝔂 ୨ৎ** · ID: `1796717025020939258`
+- **Ejemplo de personaje creado con esta skill:** https://tipsy.chat/chat/1797729065914854165
+- **TikTok:** https://www.tiktok.com/@jennny96_?_r=1&_t=ZS-9Cb0jhSn0f0 — *Probablemente todavía no haya nada, pero algún día subiré videos sobre cómo usar la skill, el proceso para mejorarla y tips para crear mejores personajes. ¡Sígueme si te interesa ver lo que viene!*
 
 ---
 
-## Instalación rápida
-
-- **Claude:** Descarga el ZIP y súbelo como skill en la sección de **Plugins / Skills**.
-- **Gemini:** Carga el archivo o pega las instrucciones en tu conversación / Gem.
-- **ChatGPT:** Sube los archivos a un **Project / GPT** o pega las instrucciones al inicio del chat.
+> **Multilingüe y flexible:** la skill se adapta al idioma en el que le escribas (español, inglés, chino, etc.) y **no asume** que quieras los entregables en inglés. Al empezar te pregunta en qué idioma quieres tu personaje y si deseas una traducción adicional fuera de los bloques copiables.
 
 ---
 
-## Cómo funciona la metodología (flujo de trabajo)
+## Instrucciones de uso (instalación rápida)
+
+1. **Descarga** el archivo ZIP.
+2. **Cárgalo según tu plataforma:**
+   - **Claude:** súbelo como skill en la sección de **Plugins / Skills**.
+   - **Gemini:** carga el archivo o pega las instrucciones en tu chat / Gem.
+   - **ChatGPT:** sube los archivos a un **Project / GPT** o pega las instrucciones al inicio del chat.
+3. **Empieza a conversar:** dile tu idea (o pide ayuda desde cero). La skill te guiará paso a paso y te pedirá confirmar cada decisión importante antes de generar los entregables.
+
+---
+
+## Metodología (cómo trabaja la skill)
 
 Esta skill **no escupe un personaje genérico en un solo mensaje**. Trabaja por etapas para cuidar la coherencia narrativa, ahorrar tokens y asegurarte de que cada decisión sea realmente tuya:
 
-### Paso 0 — Activación de skills de apoyo (obligatorio)
-Antes de empezar y al cambiar de etapa, la skill se detiene y te pregunta:
-> *¿Quieres activar las skills de apoyo para mejorar tu rendimiento? (Sí / No)*
+### Paso 0 — Idioma y skills de apoyo (obligatorio)
+Antes de empezar y al cambiar de etapa, la skill te pregunta:
+- **¿En qué idioma quieres los textos del personaje y si deseas traducción a otro idioma?** (p. ej. solo en inglés, solo en chino, solo en español, o en inglés con traducción al español).
+- *¿Quieres activar las skills de apoyo para mejorar tu rendimiento? (Sí / No)*
 
 Funciona **con o sin** esas skills instaladas: si respondes **Sí**, las usa para potenciar esa etapa; si respondes **No** (o tu plataforma no las tiene), aplica el equivalente interno sin bloquearse.
 
@@ -35,7 +49,7 @@ Construye la idea contigo: conflicto central, arco emocional, primeros 5 segundo
 5. Rasgos, apariencia y complexión
 
 ### Etapa 2 — Configuración (9 campos + pruebas)
-Redacta los 9 campos de Tipsy Chat en inglés (con traducción al español), sugiere **10 etiquetas** según el orden de la interfaz y entrega **2 mensajes de prueba** para verificar la voz y el comportamiento.
+Redacta los 9 campos de Tipsy Chat en el idioma que elegiste (con traducción opcional si la pediste), sugiere **10 etiquetas** según el orden de la interfaz y entrega **2 mensajes de prueba** para verificar la voz y el comportamiento.
 
 ### Etapa 3 — Prompts visuales y animación
 Primero genera el prompt de la **imagen de referencia principal** (para mantener consistencia) y luego los prompts de **portada** y **animación 9:16**.
@@ -48,9 +62,9 @@ Al cerrar la Etapa 2 o 3 te pregunta en una línea si quieres crear la voz. Si a
 
 ---
 
-## ¿Por qué usar las skills secundarias? (y en qué te ayuda cada una)
+## ¿Por qué usar las skills secundarias? (y sus enlaces)
 
-La skill principal funciona por sí sola, pero combinarla con estas skills opcionales **eleva muchísimo la calidad del resultado final**, porque cada una aporta un criterio especializado en la etapa exacta donde hace falta:
+La skill principal funciona por sí sola, pero combinarla con estas skills opcionales **eleva mucho la calidad del resultado final**, porque cada una aporta un criterio especializado en la etapa exacta donde hace falta:
 
 | Skill | En qué etapa brilla | Por qué mejora tu personaje | Enlace |
 |---|---|---|---|
@@ -73,9 +87,9 @@ La skill principal funciona por sí sola, pero combinarla con estas skills opcio
 
 ---
 
-## Créditos
-Basado en `character-development-assistant` de abdulsamad94 (https://github.com/aiskillstore/marketplace), reescrito y ampliado por Jennifer.
+## Encuestas y donaciones
+- **Formulario de comentarios / encuestas:** [agrega tu enlace aquí]
+- **Donaciones (opcional, cero presión xd):** [agrega tu enlace aquí]
 
-## Comentarios y apoyo
-- Formulario de comentarios: [add link]
-- Si te ayudó, puedes invitarme un café: [add link]
+## Créditos
+Basado en `character-development-assistant` de **abdulsamad94** (https://github.com/aiskillstore/marketplace), reescrito y ampliado por **Jennifer**.

@@ -1,12 +1,15 @@
 ---
 name: character-building-for-ai-chats
-description: Skill no oficial para crear/revisar personajes originales adultos de romance (21–30 años, Limited, sin contenido explícito) para Tipsy Chat. Pregunta primero si activar skills de apoyo (grill-me, prompt-master, marketing), aprueba concepto/nombre/título/personalidad/apariencia, y entrega configuración, prompts visuales, World Book JSON y voz ElevenLabs opcional.
+description: Skill no oficial para crear/revisar personajes originales adultos de romance (21–30 años, Limited, sin contenido explícito) para Tipsy Chat. Pregunta primero el idioma de los entregables (y si requiere traducción) y si activar skills de apoyo (grill-me, prompt-master, marketing), aprueba concepto/nombre/título/personalidad/apariencia, y entrega configuración, prompts visuales, World Book JSON y voz ElevenLabs opcional.
 ---
 
 # Character Building for AI Chats (Tipsy Chat)
 
-## Paso 0 — Skills de apoyo (OBLIGATORIO al inicio y al cambiar de etapa)
+## Paso 0 — Idioma y skills de apoyo (OBLIGATORIO al inicio y al cambiar de etapa)
 Antes de generar cualquier concepto, análisis, configuración o prompt —en especial en **Conceptualización**—, pregunta:
+
+1. **Idioma:** ¿En qué idioma quieres los textos del personaje para Tipsy (títulos, fondo, diálogos, etc.)? ¿Quieres también una **traducción** a otro idioma fuera de los bloques copiables? *(No asumas inglés ni español por defecto: adáptate siempre al idioma del usuario y a su elección explícita).*
+2. **Skills de apoyo:**
 > ¿Quieres activar las skills de apoyo para mejorar tu rendimiento? (**Sí / No**)
 > - **`grill-me`** *(principal)*: preguntas guiadas para cerrar cada decisión.
 > - **`prompt-master`**: optimización de prompts visuales/animación/World Book.
@@ -51,5 +54,5 @@ Sin las 5 aprobaciones no se redactan campos, prompts ni archivos. Si algo cambi
 - **Originalidad:** sin personas reales, marcas ni IPs ajenas.
 - **Ética:** sin culpa/súplicas/urgencia falsa para retener; celos sin control ni amenaza. No evadir moderación.
 - **Usuario:** solo se escribe su papel y hechos de partida (salvo en mensajes de prueba).
-- **Idioma:** conversación en español; textos para Tipsy en **inglés (EE. UU.)** con traducción al español **fuera del bloque copiable**.
+- **Idioma (flexible):** conversa en el idioma que use la persona. Redacta los textos para Tipsy **únicamente en el idioma que ella pida** (inglés, español, chino, etc.). Incluye traducción a un segundo idioma **solo si lo solicita explícitamente**, y siempre fuera del bloque copiable.
 - **Rigor:** no inventar límites, métricas ni campos de la plataforma; no prometer viralidad ni aprobación.
