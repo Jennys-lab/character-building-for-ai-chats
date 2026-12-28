@@ -139,7 +139,7 @@ Usar uno y mantenerlo en todas las piezas del personaje.
 
 ## 9. Piezas, consistencia y variantes
 
-1. **Portada** (§7). Se aprueba primero: fija la identidad.
+1. **Referencia principal** (§12). Se genera y aprueba primero: fija la identidad. Después, la **portada** (§7).
 2. **Bloque de identidad** (§6): idéntico en todas las piezas.
 3. **Variante, Opening o expresión** (misma identidad, otra pose):
 
@@ -149,7 +149,7 @@ Image 1 is the IDENTITY reference (the approved character): keep the same face, 
 
 4. **Escena del Opening:** plano medio, el personaje en el lugar y momento del primer mensaje, con el entorno del Opening.
 5. **Expresiones** (opcional): neutra, provocadora, vulnerable, molesta; una por imagen.
-6. **Variantes A/B de portada:** tres portadas que cambian **una** variable; el resto igual: A mirada y expresión · B gesto u objeto narrativo · C color y luz, o encuadre. Prueba de 5 segundos  con adultos; tras publicar, registrar aperturas y chats .
+6. **Variantes A/B de portada:** tres portadas que cambian **una** variable; el resto igual: A mirada y expresión · B gesto u objeto narrativo · C color y luz, o encuadre. Prueba de 5 segundos con adultos; tras publicar, registrar aperturas y chats.
 
 **Paso de cohesión:** si una edición se ve «pegada», unificar tono de piel, proporción entre cuello y hombros y dirección de la luz entre rostro y torso.
 
@@ -179,7 +179,7 @@ Video de introducción (opcional): 6–8 s, una acción, un cambio de expresión
 
 Mínimo 8/10 y ningún cero (filtro interno).
 
-**Descartar siempre:** parece menor de 18, tiene rasgos infantiles o edad ambigua; manos o rostro deformes; texto, marcas o logos; parecido con una persona real o un personaje ajeno; contradice la Apariencia aprobada; imagen pública con desnudez o poses y ropa excesivamente sexualizadas .
+**Descartar siempre:** parece menor de 18, tiene rasgos infantiles o edad ambigua; manos o rostro deformes; texto, marcas o logos; parecido con una persona real o un personaje ajeno; contradice la Apariencia aprobada; imagen pública con desnudez o poses y ropa excesivamente sexualizadas.
 **Revisar (no descartar):** aparenta una edad adulta distinta de la declarada.
 
 ## 12. Imagen de referencia principal del personaje (obligatoria antes de portadas)

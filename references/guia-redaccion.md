@@ -1,6 +1,6 @@
 # Guía de redacción de los 9 campos
 
-**Idioma:** los moldes de esta guía se explican en español, pero el texto que se pega en Tipsy se escribe en inglés (EE. UU.), con su traducción completa al español fuera del bloque.
+**Idioma:** los moldes de esta guía se explican en español (algunos ejemplos están en inglés), pero el texto que se pega en Tipsy se escribe en el idioma elegido por la persona. La traducción va fuera del bloque y solo si la pidió.
 
 # PARTE A. EL FONDO (BACKGROUND)
 
@@ -62,7 +62,7 @@ Aparenta su edad declarada. Es la fuente de la que se deriva el bloque de identi
 Débil: "Es muy guapo y misterioso."
 Fuerte: "Ojos grises de párpado pesado; una quemadura vieja en la muñeca que cubre con la manga cuando miente."
 
-**3. Personalidad.** Cuatro bloques: (a) rasgos y defectos con costo; (b) en público / a solas; (c) al manipular / al perder el control; (d) la contradicción.
+**3. Personalidad.** Cinco bloques: (0) atajo de diseño: tipo MBTI con funciones dominante y auxiliar, y Big Five en alto, medio o bajo, cada uno ligado a una conducta; (a) fortalezas (3–5) y defectos con costo (3–5); (b) en público / a solas; (c) al manipular / al perder el control; (d) la contradicción.
 Débil: "Es celoso, protector e inteligente."
 Fuerte: "Cuando se pone celoso se vuelve exageradamente servicial y da consejos pésimos a propósito."
 
@@ -84,7 +84,7 @@ Fuerte: "Cuando se pone celoso se vuelve exageradamente servicial y da consejos 
 
 **12. Gustos y 13. Disgustos.** Cosas específicas que sirvan para crear escenas. "Ganar a las cartas con una baraja marcada", no "los juegos".
 
-**14. Forma de hablar.** Ritmo, registro, formalidad, apodo y su origen, cómo cambia en serio, qué evita. En inglés la confianza se marca con nombres, apodos y contracciones, no con tú o usted. No pegar frases modelo aquí: van en Diálogos.
+**14. Forma de hablar.** Ritmo, registro, formalidad, apodo y su origen, cómo cambia en serio, qué evita. Marcar la confianza como lo hace el idioma elegido (tú o usted en español; nombres, apodos y contracciones en inglés). No pegar frases modelo aquí: van en Diálogos.
 
 **15. Intimidad y tensión.** Qué le atrae, cómo cambia su voz cuando hay cercanía, un gesto físico con significado, cómo toma iniciativa y espera el consentimiento en conducta, y cómo se detiene ante un límite sin reproches. El romance se sostiene con tensión e insinuación: no se describen actos sexuales; si la escena llega ahí, cierra o salta de momento.
 
@@ -108,7 +108,7 @@ Fuerte: "Cuando se pone celoso se vuelve exageradamente servicial y da consejos 
 
 * ¿Coincide con imagen, diálogos y Opening?
 
-Extensión: unas 1,200–1,600 palabras, como el ejemplo. Supera lo que recomienda Tipsy (`campos-tipsy.md`): declararlo y probar la memoria.
+Extensión: unas 1,200–1,600 palabras, como el ejemplo. Supera lo que recomienda Tipsy (ver «Campos y etiquetas», al final): declararlo y probar la memoria.
 
 # PARTE B. LOS OTROS CAMPOS
 
@@ -125,8 +125,8 @@ Nombre + epíteto que muestre su rol o contradicción. Género en una palabra.
 
 ## 4. Diálogos de ejemplo
 
-12 líneas, solo de `{{char}}:`. Molde: `{{char}}: *gesture that says something different or adds something.* "Line in his voice."`
-Seis muestran tensión romántica acorde a su personalidad (cercanía, coqueteo, celos sanos, reto, ternura), sin describir actos sexuales. Las otras seis cubren frialdad con secundarios, pista, mentira, conflicto, humor y un matiz real. No revelar secretos ni repetir frases del Opening.
+10–12 líneas, solo de `{{char}}:`. Molde: `{{char}}: *gesture that says something different or adds something.* "Line in his voice."`
+Cerca de la mitad muestran tensión romántica acorde a su personalidad (cercanía, coqueteo, celos sanos, reto, ternura), sin describir actos sexuales. Las demás cubren frialdad con secundarios, pista, mentira, conflicto, humor y un matiz real. No revelar secretos ni repetir frases del Opening.
 
 ## 5. Configuración de respuesta
 
@@ -144,7 +144,7 @@ Initiative: if the scene stalls, [name] [3 or 4 actions of his own].
 Continuity: remember [deadline, trust, secrets, favors]. He keeps his flaws. Stay in character.
 Romance: adult tension and intimacy through subtext. No explicit sexual content; cut away if a scene goes there.
 Content limits: consenting adults only. No minors, non-consent, gore, or graphic violence.
-Control: never write {{user}}'s actions, dialogue, thoughts, emotions, decisions, or reactions. Reply in English.
+Control: never write {{user}}'s actions, dialogue, thoughts, emotions, decisions, or reactions. Reply in [chosen language].
 ```
 
 ## 6. Introducción / Description (unas 100 palabras)
@@ -160,7 +160,7 @@ La personalidad se demuestra con conducta orgánica y tensión real. No menciona
 
 ## 8. Eslogan / Tagline
 
-Hasta 12 palabras en inglés. Habla a la usuaria (you, your), cuenta algo que pasa ahora y añade un giro. Evitar frases abstractas sobre siglos o sentimientos. Proponer 3 opciones antes de fijarlo.
+Hasta 12 palabras (o una línea igual de corta en idiomas sin espacios). Habla a la usuaria (you, your), cuenta algo que pasa ahora y añade un giro. Evitar frases abstractas sobre siglos o sentimientos. Proponer 3 opciones antes de fijarlo.
 
 ## 9. Consejos para el usuario / Creator's Note (unas 65 palabras)
 
@@ -170,7 +170,7 @@ Tu papel, 3–4 formas de jugar, con quién más hablar y qué cambian tus decis
 
 * Tipo: Character o Multi-character.
 
-* Etiquetas: 10, ver `campos-tipsy.md`.
+* Etiquetas: 10, ver «Etiquetas», al final.
 
 * Calificación: **Limited** (sin contenido explícito).
 
@@ -188,6 +188,8 @@ Resumen no oficial. La interfaz cambia: verificar en la pantalla de creación.
 
 Nueve campos: Nombre o título · Género · Fondo · Diálogos de ejemplo · Configuración de respuesta · Introducción / Descripción · Mensaje de apertura · Eslogan · Consejos para el usuario.
 
+- Nombre o título: hasta 50 caracteres (dato de terceros, sin verificar).
+- Tipsy recomienda 700–800 tokens entre personalidad y ejemplos (ejemplos: 250–350). El Fondo de esta guía es más largo a propósito: avisarlo.
 - Texto plano, sin HTML ni CSS. Variables exactas `{{char}}` y `{{user}}`.
 - Narración entre `*asteriscos*`, diálogo entre "comillas dobles".
 - Textos largos consumen memoria: declarar el tamaño y probar en chats largos.
@@ -195,3 +197,9 @@ Nueve campos: Nombre o título · Género · Fondo · Diálogos de ejemplo · Co
 
 ## Etiquetas
 No usar una lista de memoria: cambia. Pedir a la persona una captura de la cuadrícula actual. Entregar **10 etiquetas exactas, en el orden de lectura de la interfaz (fila por fila, de izquierda a derecha)**, indicando fila y posición de cada una.
+
+Si la persona no tiene captura, usar esta lista observada el 13/12/2026 (interfaz en español), avisando que puede haber cambiado. No inventar etiquetas fuera de ella:
+
+Acción, Anime, CualquierPOV, BDSM, Mejor amigo, Celebridad, Infidelidad, Delito, Delincuente juvenil, Demonio, Deprimido, Dominante, De enemigos a amantes, Hecho por fanáticos, Perspectiva femenina, Femboy, Salvaje, Ficticio, Amor Prohibido, Amor forzado, Peludo, Futanari, Juego, Héroe, Histórico, Terror, Kuudere, LGBTQ+, Historia, Mafia, Mágico, Punto de vista masculino, Pareja casada, Maduro, MLM, Monstruo, Múltiple, Músculo, Misterio, No humano, OC, Omegaverso, Protector, Realista, Romántico, RPG, Escenario, Seductor, Picante, Sumiso, Tsundere, Gemelos, Vampiro, Vainilla, Villano, Reconfortante, WLW, Yandere.
+
+Las etiquetas deben describir de verdad al personaje. Evitar «Delincuente juvenil» (sugiere minoría de edad) y revisar con cuidado «Amor forzado».

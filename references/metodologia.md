@@ -4,11 +4,11 @@
 
 Entregar en unas 500–700 palabras:
 
-0. Paquete de descubrimiento (§5): portada en una línea, nombre, tagline y primera frase de la descripción.
+0. Paquete de descubrimiento (§2): portada en una línea, nombre, tagline y primera frase de la descripción.
 1. Concepto central en una frase.
 2. Lo más atractivo.
 3. Debilidades, contradicciones y riesgos (incluidos políticas y derechos).
-4. Originalidad: a qué tropo saturado se parece y qué lo separa .
+4. Originalidad: a qué tropo saturado se parece y qué lo separa.
 5. Público probable y potencial.
 6. Mejoras concretas y versión optimizada que conserve la esencia.
 7. Síntesis: psicología, conflicto, arco emocional, voz y ejemplo de arranque.
@@ -33,15 +33,15 @@ Portada, título y arranque de la descripción se diseñan **juntos y desde la e
 | Elemento | Trabajo | Regla |
 |---|---|---|
 | Portada | Emoción y género al instante | Rostro grande y legible, una emoción, un gesto u objeto que plantee la situación |
-| Nombre / título | Recordable y coherente con la imagen | Fácil de leer en inglés; nombre + rol o contradicción; imagen y título cuentan lo mismo |
+| Nombre / título | Recordable y coherente con la imagen | Fácil de leer en el idioma elegido; nombre + rol o contradicción; imagen y título cuentan lo mismo |
 | Tagline | Abrir una pregunta | Habla a la usuaria y cuenta algo que pasa ahora, con un hueco; ni vaga ni todo explicado |
 | Descripción, 1.ª frase | Poner a la usuaria dentro | Segunda persona, conflicto en curso, sin biografía ni lore |
 
 Fórmula de trabajo: **vínculo con la usuaria + conflicto + detalle que no encaja**.
 
-**Evaluación antes de aprobar** (0–2 cada uno; mínimo 8 de 10 y ningún cero; filtro interno, no predice resultados): se entiende en 5 segundos · deja una pregunta abierta · la usuaria sabe su papel · imagen, título y texto coinciden · se distingue de los tropos saturados .
+**Evaluación antes de aprobar** (0–2 cada uno; mínimo 8 de 10 y ningún cero; filtro interno, no predice resultados): se entiende en 5 segundos · deja una pregunta abierta · la usuaria sabe su papel · imagen, título y texto coinciden · se distingue de los tropos saturados.
 
-Entregar 3 paquetes con ganchos distintos, puntuados, y recomendar uno. Prueba: mostrar cada uno 5 segundos a personas adultas (qué entendieron, si lo abrirían); tras publicar, medir aperturas y chats (§13). Sin engaño: lo que promete el paquete se cumple en el opening.
+Entregar 3 paquetes con ganchos distintos, puntuados, y recomendar uno. Prueba: mostrar cada uno 5 segundos a personas adultas (qué entendieron, si lo abrirían); tras publicar, medir aperturas y chats. Sin engaño: lo que promete el paquete se cumple en el opening.
 
 ## 3. Psicología
 
@@ -122,7 +122,7 @@ Antes de pedir aprobación:
 9. Sin relleno: cada línea cambia el resultado.
 10. Textos pasados por `stop-slop`.
 
-**Prueba en privado antes de publicar.** Mínimo: los 2 mensajes de prueba del archivo 1. Ampliada (opcional): negar un «recuerdo»; negarse a ayudarlo; preguntar su secreto en el primer turno; acusarlo con pruebas; acercamiento romántico; despedirse (no debe retener); charlar 20+ turnos buscando repetición y olvidos. Probar en el modo de chat de destino .
+**Prueba en privado antes de publicar.** Mínimo: los 2 mensajes de prueba del archivo 1. Ampliada (opcional): negar un «recuerdo»; negarse a ayudarlo; preguntar su secreto en el primer turno; acusarlo con pruebas; acercamiento romántico; despedirse (no debe retener); charlar 20+ turnos buscando repetición y olvidos. Probar en el modo de chat de destino.
 
 ## Rol y arco del personaje
 

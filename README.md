@@ -12,6 +12,8 @@ Skill no oficial para crear y revisar personajes originales de romance adulto (2
 
 ---
 
+> 💌 **¿Ya usaste la skill? [Contesta la encuesta](https://docs.google.com/forms/d/e/1FAIpQLSe-7afLTDlS6kDRdps850eRAJaGl45vfxzder5j8Px6AUmdkg/viewform)** (unos 2 minutos).
+
 > **Multilingüe y flexible:** la skill se adapta al idioma en el que le escribas (español, inglés, chino, etc.) y **no asume** que quieras los entregables en inglés. Al empezar te pregunta en qué idioma quieres tu personaje y si deseas una traducción adicional fuera de los bloques copiables.
 
 ---
@@ -87,9 +89,9 @@ La skill principal funciona por sí sola, pero combinarla con estas skills opcio
 
 ---
 
-## Encuestas y donaciones
-- **Formulario de comentarios / encuestas:** [agrega tu enlace aquí]
-- **Donaciones (opcional, cero presión xd):** [agrega tu enlace aquí]
+## Encuesta y donaciones
+- 💌 **Encuesta (español, English, 中文; unos 2 minutos, sin datos personales):** [Contesta aquí](https://docs.google.com/forms/d/e/1FAIpQLSe-7afLTDlS6kDRdps850eRAJaGl45vfxzder5j8Px6AUmdkg/viewform). Me ayuda muchísimo a mejorar la skill. La skill te la recordará al empezar y al terminar.
+- ☕ **Donaciones (opcional, cero presión):** si te sirvió y quieres apoyar este proyecto, puedes invitarme un café en [Buy Me a Coffee](https://buymeacoffee.com/jenniferrdv).
 
 ## Créditos
 Basado en `character-development-assistant` de **abdulsamad94** (https://github.com/aiskillstore/marketplace), reescrito y ampliado por **Jennifer**.

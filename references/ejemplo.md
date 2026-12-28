@@ -1,6 +1,6 @@
 # Ejemplo de calibración (demostración, no es un personaje aprobado)
 
-Sirve para ver el nivel de detalle y la forma de los apartados. Personaje inventado; no copiar su nombre, trama, frases ni gestos en otros personajes. Se muestran solo algunos apartados del Fondo y 4 de los 10–11 diálogos.
+Sirve para ver el nivel de detalle y la forma de los apartados. Personaje inventado; no copiar su nombre, trama, frases ni gestos en otros personajes. Se muestran solo algunos apartados del Fondo y 4 de los 10–12 diálogos.
 
 ## Ficha rápida
 

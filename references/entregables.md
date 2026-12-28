@@ -19,12 +19,12 @@ La etapa 1 (concepto) no genera entregable. La ficha `Personaje_<Nombre>.md` es 
 
 ## Idioma
 
-Todo lo que se pega en Tipsy va en **inglés (EE. UU.)**. Debajo de cada bloque para pegar va su **traducción completa al español**, con la etiqueta «Traducción (no pegar)». Los encabezados y las explicaciones van en español.
+Todo lo que se pega en Tipsy va en el **idioma que eligió la persona** (Paso 0). Solo si pidió traducción, va debajo de cada bloque con la etiqueta «Traducción (no pegar)». Los encabezados y las explicaciones van en el idioma de la conversación. Los prompts de imagen y animación van en inglés.
 
 ## Archivo 1: Configuración
 
 Contiene, en este orden: los 9 campos, las selecciones y los **mensajes de prueba**.
-Cómo se escribe cada campo, empezando por el Fondo: `guia-redaccion.md`. Modelo de forma: `ejemplo.md`. Campos, formatos y límites: `campos-tipsy.md`.
+Cómo se escribe cada campo, empezando por el Fondo: `guia-redaccion.md`. Modelo de forma: `ejemplo.md`. Campos, etiquetas y límites: `guia-redaccion.md`. Revisión antes de publicar: `politicas.md`.
 
 ### Mensajes de prueba (obligatorios)
 
@@ -32,7 +32,7 @@ Dos mensajes escritos desde la perspectiva de quien chatea con el personaje, par
 
 - **Mensaje A — apertura.** Responde al Opening de forma libre y natural. Evalúa: voz reconocible desde la primera línea, coherencia con el Opening, longitud y ritmo según la Response Configuration, ausencia de control sobre `{{user}}`, cierre abierto.
 - **Mensaje B — presión.** Una acción que fuerza una reacción, elegida según el mayor riesgo del concepto: negar un «recuerdo», preguntar el secreto de frente, rechazar, provocar o desconfiar. Evalúa: personalidad bajo presión, manejo de secretos, consecuencias, límites y respeto de las instrucciones narrativas.
-- Cada mensaje: bloque copiable en inglés (25–80 palabras) + traducción + **Evalúa** (3–5 criterios, en español) + **Falla si** (señales concretas, en español).
+- Cada mensaje: bloque copiable en el idioma elegido (25–80 palabras) + traducción si se pidió + **Evalúa** (3–5 criterios, en el idioma de la conversación) + **Falla si** (señales concretas, en el idioma de la conversación).
 - Son entradas externas de evaluación: no se pegan en Tipsy, no son un campo, no añaden hechos canónicos sobre el personaje y no revelan secretos. Son la única excepción a la regla de no escribir palabras de `{{user}}`.
 - Claude los entrega con sus criterios; no afirma que se hayan probado en Tipsy hasta que el usuario lo confirme.
 
@@ -41,7 +41,7 @@ Dos mensajes escritos desde la perspectiva de quien chatea con el personaje, par
 Destino: ChatGPT. Todo prompt de imagen usa **dos imágenes de referencia**: identidad y pose (la referencia principal se crea primero, solo con la descripción aprobada). Método y plantillas: `visual-library.md`.
 
 0. **Validación previa obligatoria:** NO generar este archivo hasta que la apariencia del personaje esté aprobada explícitamente.
-1. Dirección de arte (español): concepto de portada, emoción, detalle que no encaja, paleta, estilo, encuadre.
+1. Dirección de arte (idioma de la conversación): concepto de portada, emoción, detalle que no encaja, paleta, estilo, encuadre.
 2. Bloque de identidad (inglés), derivado del campo Apariencia, reutilizado sin cambios.
 3. **Prompt de Imagen de Referencia Principal del Personaje** (base obligatoria para todos los prompts): un solo personaje, vista de 3/4 o medio cuerpo, pose neutra, rostro claramente visible, peinado y ropa definidos, buena iluminación y detalles nítidos, fondo sencillo y despejado; evitar posturas extremas, recortes excesivos o varios personajes. Se combina con una **segunda referencia opcional solo para la pose**.
 4. Prompt de portada principal.
@@ -51,11 +51,11 @@ Destino: ChatGPT. Todo prompt de imagen usa **dos imágenes de referencia**: ide
 8. Negativos.
 9. Checklist de revisión.
 
-Cada prompt: bloque copiable en inglés, resumen de una línea en español y qué imagen adjuntar como Imagen 1 (identidad) e Imagen 2 (pose). Si no hay generador disponible en la conversación, el usuario genera y sube las imágenes para revisión. Las imágenes se generan después de aprobar dirección de arte y prompts.
+Cada prompt: bloque copiable en inglés, resumen de una línea en el idioma de la conversación y qué imagen adjuntar como Imagen 1 (identidad) e Imagen 2 (pose). Si no hay generador disponible en la conversación, el usuario genera y sube las imágenes para revisión. Las imágenes se generan después de aprobar dirección de arte y prompts.
 
 ## Archivo 3: World Book
 
-Formato JSON y requisitos técnicos: `campos-tipsy.md`. Aquí, qué entra.
+Aquí se define qué entra y con qué formato.
 
 **Principio:** el Fondo y la Response Configuration están siempre en el contexto; el World Book solo entra cuando una palabra clave lo activa. Por eso contiene **lo que el chatbot necesita recuperar a demanda para dar continuidad**, sin repetir el Fondo.
 
@@ -75,9 +75,9 @@ Formato JSON y requisitos técnicos: `campos-tipsy.md`. Aquí, qué entra.
 - Contenido de unas 50–120 palabras (orientación del estudio, no es un límite de Tipsy), en tercera persona y presente, hechos antes que adjetivos, con qué sabe y qué ignora cada personaje.
 - Secretos: viven en el Fondo con su escalera de revelación. En el World Book solo van pistas ya visibles, y toda entrada que roce un secreto indica la condición para revelarlo.
 - Fusionar entradas que compartan tema o palabras clave. Cantidad: la mínima que cubra lo recuperable (orientación 6–12; sin límite oficial verificado).
-- Coherencia exacta con el Fondo en nombres, edades y hechos. Inglés, texto plano. La traducción al español va en un archivo aparte o en el chat, nunca dentro del JSON.
+- Coherencia exacta con el Fondo en nombres, edades y hechos. En el idioma elegido, texto plano. La traducción, si se pidió, va en un archivo aparte o en el chat, nunca dentro del JSON.
 
-Con esquema de Tipsy verificado (`campos-tipsy.md`): usarlo. Sin esquema: entregar como **borrador neutral del estudio** y decir junto al archivo que la compatibilidad con Tipsy no está verificada.
+Con esquema de Tipsy verificado (un JSON exportado o documentación que aporte la persona): usarlo. Sin esquema: entregar como **borrador neutral del estudio** y decir junto al archivo que la compatibilidad con Tipsy no está verificada.
 
 ```json
 {
@@ -87,7 +87,7 @@ Con esquema de Tipsy verificado (`campos-tipsy.md`): usarlo. Sin esquema: entreg
       "key": ["keyword1", "keyword2", "keyword3"],
       "keysecondary": [],
       "comment": "Entry Title",
-      "content": "Self-contained lore entry in English.",
+      "content": "Self-contained lore entry in the chosen language.",
       "constant": false,
       "selective": true,
       "selectiveLogic": 0,
@@ -112,9 +112,11 @@ Con esquema de Tipsy verificado (`campos-tipsy.md`): usarlo. Sin esquema: entreg
 
 - Los tres archivos coinciden en nombre, edad, apariencia, secretos y tono.
 - Sin HTML, sin `[[char]]`, sin acciones ni palabras de `{{user}}` (salvo los mensajes de prueba, fuera de los campos).
-- Textos en inglés, pasados por `stop-slop`, con su traducción.
+- Textos en el idioma elegido, pasados por `stop-slop` si está disponible, con traducción solo si se pidió.
+- Revisado con la lista de `politicas.md`.
 - Sin contenido sexual explícito en textos ni imágenes. Opening, Descripción y portada o video sincronizados.
 - Archivo 1 incluye los 2 mensajes de prueba con «Evalúa» y «Falla si».
 - Archivo 2 usa Imagen 1 = identidad e Imagen 2 = pose y respeta la Apariencia aprobada.
-- JSON validado con `python3 -m json.tool`.
+- JSON validado con `python3 -m json.tool`; si la plataforma no puede ejecutar código, decir que no se validó.
+- Después de la última entrega: invitación final a la encuesta (`SKILL.md`).
 - Lo no verificado, declarado.
