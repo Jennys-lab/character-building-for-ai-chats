@@ -94,4 +94,4 @@ La skill principal funciona por sí sola, pero combinarla con estas skills opcio
 - ☕ **Donaciones (opcional, cero presión):** si te sirvió y quieres apoyar este proyecto, puedes invitarme un café en [Buy Me a Coffee](https://buymeacoffee.com/jenniferrdv).
 
 ## Créditos
-Basado en `character-development-assistant` de **abdulsamad94** (https://github.com/aiskillstore/marketplace), reescrito y ampliado por **Jennifer**.
+Basado en `character-development-assistant` de **abdulsamad94** (https://github.com/aiskillstore/marketplace), reescrito y ampliado por **𝓙𝓮𝓷𝓷𝔂 ୨ৎ**.
